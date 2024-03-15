@@ -1,0 +1,25 @@
+## Overview
+
+The Product Display Page in our project provides shoppers with a seamless browsing experience by displaying products in a paginated manner. Additionally, shoppers can filter products by category to easily find items of interest. This documentation outlines the functionality of the Product Display Page and the implementation of category filters.
+
+## Product Display Page
+Pagination Implementation
+
+When a shopper makes a GET request to the endpoint api/store/products, they are presented with a page displaying products. The pagination feature ensures that only a limited number of products are displayed initially, typically about 6 products per page. A button or parameter, managed from the backend, allows users to navigate to the next page, thereby fetching the next set of products. This implementation enables users to explore a larger selection of products gradually.
+
+Category Filters
+
+Each product in our database is associated with a category. The Product Display Page includes a category filter feature, allowing users to narrow down their product search based on specific categories of interest. Shoppers can consume the same endpoint (api/store/products) with a category parameter, like so: api/store/products?category={selected_category}. This request returns all products belonging to the specified category, enabling users to focus on products within a particular category.
+
+## Implementation Details
+
+Data Manipulation
+
+Unlike the initial integration with the Fake Store API, where data was fetched externally, the Product Display Page and category filters operate on data directly from our database. This ensures faster access to product information and greater control over data presentation.
+
+Backend Handling
+
+In the backend, the pagination and category filtering logic are implemented to handle incoming requests and retrieve relevant data from the database. Pagination logic determines which subset of products to display based on the page number requested by the user. Category filtering logic filters products based on the specified category parameter, returning only those products that belong to the selected category.
+
+## Conclusion
+The Product Display Page and category filters enhance the shopping experience for users by providing them with a convenient way to browse and find products of interest. The implementation of pagination ensures that users can explore a larger selection of products without overwhelming them with too much information at once. Meanwhile, category filters enable users to refine their product search, making it easier to find items within specific categories. These features contribute to a user-friendly and efficient e-commerce platform.
