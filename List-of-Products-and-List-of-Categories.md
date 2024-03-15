@@ -9,6 +9,7 @@ We retrieve data from the Fake Store API using its endpoints for products and ca
 
 Products Endpoint: https://fakestoreapi.com/products
 Categories Endpoint: https://fakestoreapi.com/products/categories
+
 2. Data Persistence
 Upon retrieval, the data is persisted into our AWS RDS database. We establish a connection to the database and store the products and categories obtained from the Fake Store API. This process ensures that our database is populated with up-to-date information from the API.
 
