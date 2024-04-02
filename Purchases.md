@@ -17,7 +17,18 @@ This endpoint allows admin and employee users to retrieve purchases for a specif
 #### Updating Purchase Status
 **POST /api/employee/purchases**
 
-This endpoint allows admin and employee users to update the status of a purchase by providing the sale ID and the new status in the request body.
+This endpoint allows admin and employee users to update the status of a purchase by providing the sale ID and the new status in the request body. The employee role is restricted to only update the status to `TO_SEND`, while the admin role can update the status to any of the following:
+- `APPROVED`: Purchase has been approved.
+- `TO_SEND`: Purchase is ready to be sent.
+- `SENT`: Purchase has been sent.
+- `CLOSED`: Purchase is closed.
+
+**Request Body:**
+```json
+{
+  "sale_id": 123,
+  "status": "TO_SEND"
+}
 
 ### Implementation Details
 
