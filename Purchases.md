@@ -23,13 +23,6 @@ This endpoint allows admin and employee users to update the status of a purchase
 - `SENT`: Purchase has been sent.
 - `CLOSED`: Purchase is closed.
 
-**Request Body:**
-```json
-{
-  "sale_id": 123,
-  "status": "TO_SEND"
-}
-```
 ### Implementation Details
 
 #### PurchasesService
